@@ -39,7 +39,10 @@ jobs:
           KEY: ${{ secrets.OPENAI_API_KEY }}
         run: |
           if [[ -n "$KEY" ]]; then echo "ready=true" >> "$GITHUB_OUTPUT"
-          else echo "::warning::Codex review inactive. Configure OPENAI_API_KEY in Actions secrets."; fi
+          else
+            echo "::warning::Codex review inactive. Configure OPENAI_API_KEY in Actions secrets."
+            echo "AI review skipped. OPENAI_API_KEY is unavailable. See the checks job for automated tests." >> "$GITHUB_STEP_SUMMARY"
+          fi
       - uses: openai/codex-action@7c536bb5d85a1862fb9196883f1e73ac7f857114
         if: steps.config.outputs.ready == 'true'
         id: review
