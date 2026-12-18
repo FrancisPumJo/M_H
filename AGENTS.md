@@ -17,3 +17,5 @@ Before release, check internal links, form errors, mobile layout at 375 × 667 a
 ## Task guides
 
 Read docs/seo-rules.md for page changes. Use .agents/skills/service-page or .agents/skills/web-vitals as needed.
+
+For a focused verification pass use [site-audit](.agents/skills/site-audit/SKILL.md).
