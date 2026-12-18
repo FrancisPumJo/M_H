@@ -25,14 +25,7 @@ jobs:
           node-version: '22'
       - run: bash .codex/setup.sh
       - name: Verify site
-        shell: bash
-        run: |
-          if [[ -f package-lock.json ]]; then
-            npm test
-            npm run build
-          else
-            git ls-files -z -- '*.php' | xargs -0 -r -n 1 php -l
-          fi
+        run: bash scripts/codex-verify.sh
 
   review:
     if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.actor != 'dependabot[bot]'
@@ -56,6 +49,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         if: steps.config.outputs.ready == 'true'
         with:
+          ref: ${{ github.event.pull_request.base.sha }}
           fetch-depth: 0
           persist-credentials: false
       - uses: openai/codex-action@7c536bb5d85a1862fb9196883f1e73ac7f857114 # v1
