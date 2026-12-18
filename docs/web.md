@@ -1,0 +1,2 @@
+# Web standards
+Use semantic HTML with one meaningful H1 and labelled controls. Give each indexable page a distinct title and description, a canonical URL, Open Graph tags and accurate JSON-LD. Size images explicitly. Use WebP and lazy loading below the fold while loading the hero eagerly. Test keyboard navigation, working links and layout at 375 and 1280 pixels. Introduce automated browser checks with the first page.
