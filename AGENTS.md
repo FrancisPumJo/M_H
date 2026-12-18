@@ -13,3 +13,7 @@ This repository starts with project guidance only. No website, build system or h
 Use semantic HTML, labelled keyboard-accessible controls and one descriptive H1. Give public pages unique titles, descriptions, canonical URLs, Open Graph metadata and JSON-LD matching visible facts. Add indexable routes to the sitemap. Include image dimensions and appropriate alt text. Use lazy-loaded WebP below the fold and load the hero eagerly.
 
 Before release, check internal links, form errors, mobile layout at 375 × 667 and desktop layout at 1440 × 900. Use synthetic test data and mock external submissions. Record the approved domain, audience and primary action when supplied.
+
+## Task guides
+
+Read docs/seo-rules.md for page changes. Use .agents/skills/service-page or .agents/skills/web-vitals as needed.
